@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+reports/*.json
+*.mp4
+*.webm
+*.zip
+.env
+
+# Ignore large training artifacts, PyTorch weights & root duplicates
+aimhound_yolov11s_graphs_and_heatmaps/
+*.pt
+/best.onnx
+/BACKGROUND.png
+/MAIN LOGO.png
+/CHATBOT LOGO.png

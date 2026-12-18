@@ -1,0 +1,24 @@
+AIMHOUND // YOLOv11s MODEL DIRECTORY
+====================================
+
+Drop your trained Valorant YOLOv11s weights into this folder:
+
+  - Recommended (Fastest / DirectML GPU + CPU):  best.onnx
+  - Alternative (PyTorch / Ultralytics):         best.pt
+
+Expected Input:
+  - Center 640x640 ROI crop around the crosshair (RGB, float32 [0..1])
+
+Expected Classes (18):
+  0: enemy-head       6: astra-smoke      12: kayo-flash
+  1: enemy-body       7: brim-smoke       13: reyna-flash
+  2: teammate         8: viper-smoke      14: phoenix-flash
+  3: spike            9: jett-smoke       15: yoru-flash
+  4: orb             10: clove-smoke      16: breach-flash
+  5: omen-smoke      11: miks-smoke       17: skye-flash
+
+Note:
+  Until best.onnx or best.pt is placed here, AIMHOUND automatically runs in
+  DEMO / DUMMY MODE — reading real video metadata via OpenCV and producing
+  realistic deterministic telemetry so you can test the full pipeline and
+  HOUND TUTOR immediately.
